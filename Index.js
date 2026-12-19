@@ -50,9 +50,9 @@ function CreateList() {
     Filtered().forEach((Fil) => {
         const item = document.createElement('li')
         if (Fil.stock) {
-            item.textContent = `${Fil.title} ${Fil.id} ${Fil.category} В наличии`
+            item.textContent = `${Fil.title} ${Fil.code} ${Fil.category} В наличии`
         } else {
-            item.textContent = `${Fil.title} ${Fil.id} ${Fil.category} Нет вналичии`
+            item.textContent = `${Fil.title} ${Fil.code} ${Fil.category} Нет вналичии`
         }
         list.append(item)
     })
